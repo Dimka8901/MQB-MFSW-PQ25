@@ -32,7 +32,7 @@ STM32F103C8T6, Keil MDK 5.
 | 2 | біт0 SET (Neu_Setzen), біт1 RES (Recall), біти2-3 Sender, біти4-7 лічильник 0…15 |
 | 3 | `0x00` (Typ_Hauptschalt = 0, вимикач з фіксацією) |
 
-`GRA_SENDER` у `main.c`:
+`GRA_SENDER` у `software/Core/Src/main.c`:
 - `1` (за замовчуванням) — SET, RES, «+», «−» окремі функції;
 - `3` — «−» = SET/зменшити, «+» = RES/збільшити.
 
@@ -56,8 +56,8 @@ VW T6 з BCM 7E0 937 090 + EDC16U1 070906016AJ (T5 AXD 2.5 TDI) на **штат�
 ## Збирання
 
 - Keil MDK 5, ARM Compiler 6, пакет `Keil.STM32F1xx_DFP.2.4.1`
-- Відкрити `MDK-ARM/LIN_MFSW_ADAPTER.uvprojx`, Build, прошити через J-Link / ST-Link
-- `DEBUG_STANDALONE` і `HW_BRINGUP_TEST` у `main.c` мають бути `0` для робочої збірки
+- Відкрити `software/MDK-ARM/LIN_MFSW_ADAPTER.uvprojx`, Build, прошити через J-Link / ST-Link
+- `DEBUG_STANDALONE` і `HW_BRINGUP_TEST` у `software/Core/Src/main.c` мають бути `0` для робочої збірки
 
 ## Висновки (піни)
 
@@ -90,4 +90,4 @@ Firmware for a LIN adapter that retrofits a VW MQB Evo multifunction steering wh
 
 **Tested:** VW T6, BCM 7E0 937 090, EDC16U1 070906016AJ (stock software), ACC address 13 removed from the gateway list.
 
-**Build:** Keil MDK 5 with ARM Compiler 6 and `Keil.STM32F1xx_DFP.2.4.1`; open `MDK-ARM/LIN_MFSW_ADAPTER.uvprojx`.
+**Build:** Keil MDK 5 with ARM Compiler 6 and `Keil.STM32F1xx_DFP.2.4.1`; open `software/MDK-ARM/LIN_MFSW_ADAPTER.uvprojx`.

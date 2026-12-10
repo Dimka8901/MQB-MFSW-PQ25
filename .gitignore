@@ -1,5 +1,5 @@
 # Keil build output
-MDK-ARM/LIN_MFSW_ADAPTER/
+software/MDK-ARM/LIN_MFSW_ADAPTER/
 *.o
 *.d
 *.crf
