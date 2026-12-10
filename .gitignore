@@ -1,0 +1,26 @@
+# Keil build output
+MDK-ARM/LIN_MFSW_ADAPTER/
+*.o
+*.d
+*.crf
+*.axf
+*.map
+*.lst
+*.htm
+*.lnp
+*.dep
+*.iex
+*.sct
+*.Bak
+*.bak
+
+# Keil per-user GUI/debug state
+*.uvguix.*
+JLinkLog.txt
+JLinkSettings.ini
+EventRecorder*.log
+
+# OS / editor
+Thumbs.db
+.DS_Store
+.vscode/

@@ -1,0 +1,6 @@
+* text=auto
+*.uvprojx text eol=crlf
+*.uvoptx text eol=crlf
+*.ioc text eol=crlf
+*.hex binary
+*.bin binary
